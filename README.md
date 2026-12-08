@@ -36,4 +36,4 @@ If Maven's exec plugin is unavailable, run `BusResv.BusDemo` from NetBeans after
 
 ## Attribution
 
-This project structure and feature scope were recreated with reference to the Bus Reservation section of the Logic First Tamil JDBC tutorial: https://youtu.be/EYc5oBLYi24. The tutorial's linked source is https://github.com/LogicFirstTamil/JDBC/tree/main/JDBC/src. Review and adapt the project to match your own implementation before submitting or publishing it.
+This project structure and feature scope were recreated with reference to the Bus Reservation section of the Logic First Tamil JDBC tutorial: https://youtu.be/EYc5oBLYi24. The tutorial's linked source is https://github.com/LogicFirstTamil/JDBC/tree/main/JDBC/src.
